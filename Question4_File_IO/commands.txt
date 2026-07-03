@@ -1,0 +1,39 @@
+Command: lsof
+
+Explanation:
+Listed all open files and the processes currently using them.
+
+------------------------------------------------------------
+
+Command: ulimit -a
+
+Explanation:
+Displayed the resource limits configured for the current user.
+
+------------------------------------------------------------
+
+Command: echo "Hello Linux" > output.txt
+
+Explanation:
+Redirected standard output into a text file.
+
+------------------------------------------------------------
+
+Command: ls nonexistent 2> error.txt
+
+Explanation:
+Redirected the error message into a separate file using standard error redirection.
+
+------------------------------------------------------------
+
+Command: cat output.txt
+
+Explanation:
+Displayed the redirected standard output.
+
+------------------------------------------------------------
+
+Command: cat error.txt
+
+Explanation:
+Displayed the redirected error message.

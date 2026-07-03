@@ -1,0 +1,37 @@
+Link Analysis Report
+
+Inode Numbers:
+total 16
+144859582 -rw-r--r--@ 1 zainabansari  staff   0 Jul  3 17:25 Link_Analysis_Report.txt
+144859583 -rw-r--r--@ 1 zainabansari  staff   0 Jul  3 17:25 commands.txt
+144861597 -rw-r--r--@ 2 zainabansari  staff  10 Jul  3 17:41 hardlink.txt
+144861597 -rw-r--r--@ 2 zainabansari  staff  10 Jul  3 17:41 original.txt
+144859584 drwxr-xr-x@ 2 zainabansari  staff  64 Jul  3 17:25 screenshots
+144861727 lrwxr-xr-x@ 1 zainabansari  staff  12 Jul  3 17:41 softlink.txt -> original.txt
+
+Comparison:
+
+Hard Link:
+Shares the same inode as the original file.
+
+Symbolic Link:
+Contains only the path to the original file and has a different inode.
+
+Effect of Deleting Original File:
+
+Hard Link:
+The file remained accessible.
+
+Symbolic Link:
+The link became broken because the original file was removed.
+
+Metadata:
+stat original.txt
+stat hardlink.txt
+stat softlink.txt
+16777234 144861597 -rw-r--r-- 2 zainabansari staff 0 10 "Jul  3 17:41:28 2026" "Jul  3 17:41:12 2026" "Jul  3 17:41:26 2026" "Jul  3 17:41:12 2026" 4096 8 0 original.txt
+16777234 144861597 -rw-r--r-- 2 zainabansari staff 0 10 "Jul  3 17:41:28 2026" "Jul  3 17:41:12 2026" "Jul  3 17:41:26 2026" "Jul  3 17:41:12 2026" 4096 8 0 hardlink.txt
+16777234 144861727 lrwxr-xr-x 1 zainabansari staff 0 12 "Jul  3 17:41:33 2026" "Jul  3 17:41:33 2026" "Jul  3 17:41:33 2026" "Jul  3 17:41:33 2026" 4096 0 0 softlink.txt
+
+Conclusion:
+Hard links share the same inode and remain valid after deleting the original file. Symbolic links only reference the file path and become invalid if the original file is deleted.

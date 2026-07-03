@@ -1,0 +1,57 @@
+Command: whoami
+
+Purpose:
+Displays the username of the currently logged-in user.
+
+Observation:
+The command displayed my Linux username successfully.
+
+--------------------------------------------------
+
+Command: groups
+
+Purpose:
+Shows all groups associated with my user account.
+
+Observation:
+The output listed all the groups my account belongs to.
+
+--------------------------------------------------
+
+Command: echo $SHELL
+
+Purpose:
+Displays the current shell.
+
+Observation:
+The system is using the Bash shell.
+
+--------------------------------------------------
+
+Command: pwd
+
+Purpose:
+Displays the current working directory.
+
+Observation:
+The command showed my current directory.
+
+--------------------------------------------------
+
+Command: ls -la
+
+Purpose:
+Lists all files and folders including hidden files.
+
+Observation:
+The output displayed files with permissions and ownership.
+
+--------------------------------------------------
+
+Command: ping -c 4 google.com
+
+Purpose:
+Tests internet connectivity.
+
+Observation:
+The system successfully received replies from Google, confirming network connectivity.

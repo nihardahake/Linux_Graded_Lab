@@ -1,0 +1,60 @@
+Command: mkdir ProjectWorkspace
+
+Explanation:
+Created the main project workspace directory for storing project files.
+
+------------------------------------------------------------
+
+Command: cd ProjectWorkspace
+
+Explanation:
+Moved into the project workspace directory.
+
+------------------------------------------------------------
+
+Command: mkdir docs reports backups
+
+Explanation:
+Created three subdirectories to organize project documentation, reports, and backups.
+
+------------------------------------------------------------
+
+Command: touch docs/plan.txt
+
+Explanation:
+Created a sample file inside the docs folder.
+
+------------------------------------------------------------
+
+Command: ls -ld ProjectWorkspace
+
+Explanation:
+Displayed the current permissions and ownership of the workspace directory.
+
+------------------------------------------------------------
+
+Command: chmod 750 ProjectWorkspace
+
+Explanation:
+Modified the directory permissions to provide full access to the owner, limited access to the group, and no access to others.
+
+------------------------------------------------------------
+
+Command: ls -ld ProjectWorkspace
+
+Explanation:
+Verified that the permissions were successfully updated.
+
+------------------------------------------------------------
+
+Command: ls -l
+
+Explanation:
+Displayed the ownership and permissions of files and directories.
+
+------------------------------------------------------------
+
+Command: umask
+
+Explanation:
+Displayed the default permission mask used for newly created files and directories.

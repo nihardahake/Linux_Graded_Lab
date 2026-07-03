@@ -1,0 +1,73 @@
+Storage Assessment Report
+
+Available Storage Devices:
+/dev/disk0 (internal, physical):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      GUID_partition_scheme                        *251.0 GB   disk0
+   1:             Apple_APFS_ISC Container disk1         524.3 MB   disk0s1
+   2:                 Apple_APFS Container disk3         245.1 GB   disk0s2
+   3:        Apple_APFS_Recovery Container disk2         5.4 GB     disk0s3
+
+/dev/disk3 (synthesized):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      APFS Container Scheme -                      +245.1 GB   disk3
+                                 Physical Store disk0s2
+   1:                APFS Volume Macintosh HD            13.3 GB    disk3s1
+   2:              APFS Snapshot com.apple.os.update-... 13.3 GB    disk3s1s1
+   3:                APFS Volume Preboot                 12.3 GB    disk3s2
+   4:                APFS Volume Recovery                1.9 GB     disk3s3
+   5:                APFS Volume Data                    194.1 GB   disk3s5
+   6:                APFS Volume VM                      3.2 GB     disk3s6
+
+Mounted File Systems:
+/dev/disk3s1s1 on / (apfs, sealed, local, read-only, journaled)
+devfs on /dev (devfs, local, nobrowse)
+/dev/disk3s6 on /System/Volumes/VM (apfs, local, noexec, journaled, noatime, nobrowse)
+/dev/disk3s2 on /System/Volumes/Preboot (apfs, local, journaled, nobrowse)
+/dev/disk3s4 on /System/Volumes/Update (apfs, local, journaled, nobrowse)
+/dev/disk1s2 on /System/Volumes/xarts (apfs, local, noexec, journaled, noatime, nobrowse)
+/dev/disk1s1 on /System/Volumes/iSCPreboot (apfs, local, journaled, nobrowse)
+/dev/disk1s3 on /System/Volumes/Hardware (apfs, local, journaled, nobrowse)
+/dev/disk3s5 on /System/Volumes/Data (apfs, local, journaled, nobrowse, protect, root data)
+map auto_home on /System/Volumes/Data/home (autofs, automounted, nobrowse)
+/dev/disk3s1 on /System/Volumes/Update/mnt1 (apfs, sealed, local, journaled, nobrowse)
+/Users/zainabansari/Downloads/Visual Studio Code.app on /private/var/folders/y0/vd7797rs02z20_rm20b5q0zc0000gn/T/AppTranslocation/E48B12C5-8EA3-4C5C-9FE3-8BE601F8D511 (nullfs, local, nodev, nosuid, read-only, nobrowse, mounted by zainabansari)
+
+Disk Usage Statistics:
+Filesystem                                              Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1                                         228Gi    12Gi    18Gi    41%    404k  189M    0%   /
+devfs                                                  205Ki   205Ki     0Bi   100%     710     0  100%   /dev
+/dev/disk3s6                                           228Gi   3.0Gi    18Gi    15%       3  189M    0%   /System/Volumes/VM
+/dev/disk3s2                                           228Gi    11Gi    18Gi    39%    1.6k  189M    0%   /System/Volumes/Preboot
+/dev/disk3s4                                           228Gi   682Mi    18Gi     4%     307  189M    0%   /System/Volumes/Update
+/dev/disk1s2                                           500Mi   6.0Mi   482Mi     2%       3  4.9M    0%   /System/Volumes/xarts
+/dev/disk1s1                                           500Mi   6.2Mi   482Mi     2%      37  4.9M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3                                           500Mi   772Ki   482Mi     1%      46  4.9M    0%   /System/Volumes/Hardware
+/dev/disk3s5                                           228Gi   181Gi    18Gi    91%    1.8M  189M    1%   /System/Volumes/Data
+map auto_home                                            0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+/dev/disk3s1                                           228Gi    12Gi    18Gi    41%    406k  189M    0%   /System/Volumes/Update/mnt1
+/Users/zainabansari/Downloads/Visual Studio Code.app   228Gi   181Gi    19Gi    91%    1.8M  194M    1%   /private/var/folders/y0/vd7797rs02z20_rm20b5q0zc0000gn/T/AppTranslocation/E48B12C5-8EA3-4C5C-9FE3-8BE601F8D511
+
+Inode Usage Statistics:
+Filesystem                                           512-blocks      Used Available Capacity iused     ifree %iused  Mounted on
+/dev/disk3s1s1                                        478724992  25884040  37838960    41%  404475 189194800    0%   /
+devfs                                                       410       410         0   100%     710         0  100%   /dev
+/dev/disk3s6                                          478724992   6292768  37838960    15%       3 189194800    0%   /System/Volumes/VM
+/dev/disk3s2                                          478724992  24093256  37838960    39%    1579 189194800    0%   /System/Volumes/Preboot
+/dev/disk3s4                                          478724992   1397248  37838960     4%     307 189194800    0%   /System/Volumes/Update
+/dev/disk1s2                                            1024000     12328    987728     2%       3   4938640    0%   /System/Volumes/xarts
+/dev/disk1s1                                            1024000     12680    987728     2%      37   4938640    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3                                            1024000      1544    987728     1%      46   4938640    0%   /System/Volumes/Hardware
+/dev/disk3s5                                          478724992 379177104  37838960    91% 1842366 189194800    1%   /System/Volumes/Data
+map auto_home                                                 0         0         0   100%       0         0     -   /System/Volumes/Data/home
+/dev/disk3s1                                          478724992  25884040  37838960    41%  406331 189194800    0%   /System/Volumes/Update/mnt1
+/Users/zainabansari/Downloads/Visual Studio Code.app  478724992 380305424  38808936    91% 1837337 194044680    1%   /private/var/folders/y0/vd7797rs02z20_rm20b5q0zc0000gn/T/AppTranslocation/E48B12C5-8EA3-4C5C-9FE3-8BE601F8D511
+
+Storage Health Observations:
+The storage devices appear to be functioning normally with available free space and healthy inode utilization.
+
+Recommendations:
+1. Monitor disk usage regularly.
+2. Remove unnecessary files to free storage space.
+3. Monitor inode usage to prevent filesystem issues.
+4. Enable SMART monitoring for disk health checks.

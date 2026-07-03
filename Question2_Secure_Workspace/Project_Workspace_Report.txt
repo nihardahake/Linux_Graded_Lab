@@ -1,0 +1,25 @@
+Project Workspace Report
+
+Directory Structure Created:
+ProjectWorkspace
+├── docs
+├── reports
+└── backups
+
+Permissions Before Modification:
+drwxr-xr-x@ 5 zainabansari  staff  160 Jul  3 17:30 .
+
+Permissions After Modification:
+drwxr-x---@ 5 zainabansari  staff  160 Jul  3 17:30 .
+
+Ownership Details:
+total 0
+drwxr-xr-x@ 2 zainabansari  staff  64 Jul  3 17:30 backups
+drwxr-xr-x@ 3 zainabansari  staff  96 Jul  3 17:30 docs
+drwxr-xr-x@ 2 zainabansari  staff  64 Jul  3 17:30 reports
+
+Current Umask Value:
+022
+
+Explanation:
+The workspace was created successfully. Permissions were modified using chmod to improve security. The owner has full access, while unauthorized users are restricted from accessing project files.mkdir ProjectWorkspace

@@ -1,0 +1,67 @@
+Command: echo "Linux Lab" > original.txt
+
+Explanation:
+Created the original file.
+
+------------------------------------------------------------
+
+Command: ln original.txt hardlink.txt
+
+Explanation:
+Created a hard link to the original file.
+
+------------------------------------------------------------
+
+Command: ln -s original.txt softlink.txt
+
+Explanation:
+Created a symbolic link to the original file.
+
+------------------------------------------------------------
+
+Command: ls -li
+
+Explanation:
+Displayed inode numbers for all files.
+
+------------------------------------------------------------
+
+Command: stat original.txt
+
+Explanation:
+Displayed detailed metadata of the original file.
+
+------------------------------------------------------------
+
+Command: stat hardlink.txt
+
+Explanation:
+Displayed metadata of the hard link.
+
+------------------------------------------------------------
+
+Command: stat softlink.txt
+
+Explanation:
+Displayed metadata of the symbolic link.
+
+------------------------------------------------------------
+
+Command: rm original.txt
+
+Explanation:
+Deleted the original file.
+
+------------------------------------------------------------
+
+Command: cat hardlink.txt
+
+Explanation:
+Verified that the hard link still accessed the file.
+
+------------------------------------------------------------
+
+Command: cat softlink.txt
+
+Explanation:
+Verified that the symbolic link became broken after deleting the original file.

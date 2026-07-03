@@ -1,0 +1,32 @@
+Command: lsblk
+
+Explanation:
+Displayed all available storage devices and partitions.
+
+------------------------------------------------------------
+
+Command: df -h
+
+Explanation:
+Displayed disk usage in a human-readable format.
+
+------------------------------------------------------------
+
+Command: df -i
+
+Explanation:
+Displayed inode utilization for mounted filesystems.
+
+------------------------------------------------------------
+
+Command: mount
+
+Explanation:
+Displayed all mounted filesystems.
+
+------------------------------------------------------------
+
+Command: vi Storage_Assessment_Report.txt
+
+Explanation:
+Created and edited the storage assessment report using the vi editor.

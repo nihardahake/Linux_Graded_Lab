@@ -1,0 +1,47 @@
+File I/O Investigation Report
+
+Open Files:
+AXVisualS 11021 zainabansari    0r      CHR                3,2       0t0                 336 /dev/null
+AXVisualS 11021 zainabansari    1u      CHR                3,2       0t0                 336 /dev/null
+AXVisualS 11021 zainabansari    2u      CHR                3,2       0t0                 336 /dev/null
+mdworker_ 11022 zainabansari  cwd       DIR               1,18       640                   2 /
+mdworker_ 11022 zainabansari  txt       REG               1,18   1133680 1152921500312170450 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
+mdworker_ 11022 zainabansari  txt       REG               1,18     58308           144575325 /Library/Preferences/Logging/.plist-cache.qUsR8mol
+mdworker_ 11022 zainabansari  txt       REG               1,18   7272216 1152921500312530583 /usr/share/file/magic.mgc
+mdworker_ 11022 zainabansari  txt       REG               1,18  10469376           144784707 /private/var/folders/y0/vd7797rs02z20_rm20b5q0zc0000gn/0/com.apple.LaunchServices.dv/com.apple.LaunchServices-5028-v2.csstore
+mdworker_ 11022 zainabansari  txt       REG               1,18  32572416 1152921500312536473 /usr/share/icu/icudt74l.dat
+mdworker_ 11022 zainabansari    0r      CHR                3,2       0t0                 336 /dev/null
+mdworker_ 11022 zainabansari    1u      CHR                3,2       0t0                 336 /dev/null
+mdworker_ 11022 zainabansari    2u      CHR                3,2       0t0                 336 /dev/null
+lsof      11171 zainabansari  cwd       DIR               1,18       160           144859628 /Users/zainabansari/Linux_Graded_Lab/Question4_File_IO
+lsof      11171 zainabansari  txt       REG               1,18    307552 1152921500312529350 /usr/sbin/lsof
+lsof      11171 zainabansari    0u      CHR               16,3   0t11303                 777 /dev/ttys003
+lsof      11171 zainabansari    1u      CHR               16,3   0t11303                 777 /dev/ttys003
+lsof      11171 zainabansari    2u      CHR               16,3   0t11303                 777 /dev/ttys003
+lsof      11171 zainabansari    4      PIPE 0xa346312950f982ef     16384                     ->0x787e3a595f624527
+lsof      11171 zainabansari    5      PIPE 0xa2427df03f630b02     16384                     ->0xc7deb7322d380a4d
+
+Resource Limits:
+-t: cpu time (seconds)              unlimited
+-f: file size (blocks)              unlimited
+-d: data seg size (kbytes)          unlimited
+-s: stack size (kbytes)             8176
+-c: core file size (blocks)         0
+-v: address space (kbytes)          unlimited
+-l: locked-in-memory size (kbytes)  unlimited
+-u: processes                       1333
+-n: file descriptors                1048575
+
+Output Redirection:
+Hello Linux
+
+Error Redirection:
+ls: nonexistent: No such file or directory
+
+Technical Observations:
+Linux uses file descriptors for input and output.
+0 = Standard Input
+1 = Standard Output
+2 = Standard Error
+
+Output and errors can be redirected into different files for easier management and troubleshooting.
