@@ -1,17 +1,17 @@
 Linux Environment Verification Report
 
 Username:
-zainabansari
+niharmac
 
 Groups:
-staff everyone localaccounts _appserverusr admin _appserveradm _lpadmin com.apple.sharepoint.group.1 _appstore _lpoperator _developer _analyticsusers com.apple.access_ftp com.apple.access_screensharing com.apple.access_ssh com.apple.access_remote_ae com.apple.sharepoint.group.2
+staff everyone localaccounts _appserverusr admin _appserveradm _appstore _lpadmin _lpoperator _developer _analyticsusers com.apple.access_ftp com.apple.access_screensharing com.apple.access_ssh com.apple.access_remote_ae com.apple.sharepoint.group.1
 
 
 Current Shell:
 /bin/zsh
 
 Current Working Directory:
-/home/zainabansari/Linux_Graded_Lab
+/home/niharmac/Linux_Graded_Lab
 
 Files and Directories:
 Environment_Report.txt
